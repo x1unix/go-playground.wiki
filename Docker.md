@@ -2,7 +2,7 @@ This page describes how to use Better Go Playground Docker image.
 
 ## Using prebuilt image
 
-Prebuilt Docker image is available in [Docker Hub](https://hub.docker.com/r/x1unix/go-playground)
+Prebuilt Docker image is available in [Docker Hub](https://hub.docker.com/r/x1unix/go-playground) and [GitHub Container Registry](https://github.com/x1unix/go-playground/pkgs/container/go-playground%2Fgo-playground)
 
 ### Starting container
 
@@ -15,6 +15,10 @@ services:
     # 'latest' used only for example purposes.
     # It's strongly recommended to use a specific version (tag).
     image: x1unix/go-playground:latest
+
+    # Also, you can use image from GitHub Container Registry
+    #image: ghcr.io/x1unix/go-playground/go-playground:latest
+
     restart: always
     environment:
       APP_CLEAN_INTERVAL: 30m

@@ -27,11 +27,17 @@ make docker [...params]
 
 **Required params**
 
-* `TAG` - Image tag (e.g. `1.2.3`)
-* `DOCKER_USER` - Docker repository user
-* `DOCKER_PASS` - Docker repository password
+| Parameter     | Description                |
+| ------------- | -------------------------- |
+| `TAG`         | Image tag (version)        |
+| `DOCKER_USER` | Docker repository user     |
+| `DOCKER_PASS` | Docker repository password |
 
 **Optional params**
 
-* `GTAG` - Google Analytics tag
-* `IMG_NAME` - Docker image name (default is `x1unix/go-playground`)
+
+| Parameter     | Defaults               | Description                |
+| ------------- | ---------------------- | -------------------------- |
+| `IMG_NAME`    | `x1unix/go-playground` | Image tag (version)        |
+| 
+

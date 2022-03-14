@@ -4,6 +4,25 @@ This page describes how to use Better Go Playground Docker image.
 
 Prebuilt Docker image is available in [Docker Hub](https://hub.docker.com/r/x1unix/go-playground)
 
+### Starting container
+
+Here is an example of minimal `docker-compose.yml` for starting a simple playground instance:
+
+```yaml
+version: '2'
+services:
+  playground:
+    # 'latest' used only for example purposes.
+    # It's strongly recommended to use a specific version (tag).
+    image: x1unix/go-playground:latest
+    restart: always
+    environment:
+      APP_CLEAN_INTERVAL: 30m
+    ports:
+      # Bind port 80 to container
+      - 127.0.0.1:80:8000
+```
+
 ### Environment variables
 
 Playground server can be configured using environment variables described below.
@@ -39,5 +58,3 @@ make docker [...params]
 | Parameter     | Defaults               | Description                |
 | ------------- | ---------------------- | -------------------------- |
 | `IMG_NAME`    | `x1unix/go-playground` | Image tag (version)        |
-| 
-

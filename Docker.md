@@ -8,10 +8,14 @@ Prebuilt Docker image is available in [Docker Hub](https://hub.docker.com/r/x1un
 
 Playground server can be configured using environment variables described below.
 
-* `GOROOT` - Go SDK source root (default: `/usr/local/go`)
-* `APP_CLEAN_INTERVAL` - WebAssembly build artifacts clean interval (default: `10m`)
-* `APP_DEBUG` - Controls debug mode
-* `APP_PLAYGROUND_URL` - URL to original Go playground service that used to run Go programs by default. (default is `https://play.golang.org`)
+| Environment Variable | Example                        | Description                                            |
+| -------------------- | ------------------------------ | ------------------------------------------------------ |
+| `GOROOT`             | `/usr/local/go`                | Go root location. Uses `go env GOROOT` as fallback.    |
+| `APP_DEBUG`          | `false`                        | Enables debug logging.                                 |
+| `APP_PLAYGROUND_URL` | `https://play.golang.org`      | Official Go playground service URL.                    |
+| `APP_GOTIP_URL`      | `https://gotipplay.golang.org` | GoTip playground service URL.                          |
+| `APP_GTAG_ID`        | `US-123456789-0`               | Google Analytics Tag ID. Disables analytics if empty.  |
+| `APP_CLEAN_INTERVAL` | `10m`                          | WebAssembly build files cache cleanup interval.        |
 
 ## Building custom image
 

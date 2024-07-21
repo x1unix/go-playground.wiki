@@ -1,3 +1,3 @@
 Welcome to the go-playground wiki!
 
-* [Using with Docker](https://github.com/x1unix/go-playground/wiki/Docker)
+* [Deployment documentation](https://github.com/x1unix/go-playground/blob/master/docs/deployment/README.md)
